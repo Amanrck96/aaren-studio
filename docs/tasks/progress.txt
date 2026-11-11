@@ -84,3 +84,18 @@ Initialized: 2026-08-30
   * src/app/admin/dashboard/page.tsx
   * docs/tasks/progress.txt
 --------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+[2026-11-11] OpenGraph Link Preview Optimization ("I am where design is")
+- Status: Completed
+- Tasks Completed:
+  * Replaced all instances of "creative studio & material house" across description and OpenGraph metadata in src/app/layout.tsx.
+  * Added explicit OpenGraph images specification pointing to /icon.png (512x512 brand mark).
+  * Set production metadataBase and default canonical URL to https://www.aarenintpro.com.
+  * Updated NEXT_PUBLIC_SITE_URL and NEXTAUTH_URL across environment files.
+- Files Modified:
+  * src/app/layout.tsx
+  * .env
+  * .env.production
+  * docs/tasks/progress.txt
+--------------------------------------------------------------------------------

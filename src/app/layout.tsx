@@ -15,21 +15,29 @@ const jost = localFont({
 export const metadata: Metadata = {
   title: "AAREN | I am where design is",
   description:
-    "A creative studio and material house dedicated to designing and producing immersive spatial experiences — meant to evoke feeling. Our work spans disciplines, unified by the singular drive of crafting unforgettable environments.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://aarenstudio.vercel.app"),
+    "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling. Our work spans disciplines, unified by the singular drive of crafting unforgettable environments.",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com"),
   openGraph: {
     title: "AAREN | I am where design is",
     description:
-      "A creative studio and material house dedicated to designing and producing immersive spatial experiences — meant to evoke feeling.",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://aarenstudio.vercel.app",
-    siteName: "Aaren Creative Studio",
+      "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling.",
+    url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com",
+    siteName: "AAREN",
     type: "website",
+    images: [
+      {
+        url: "/icon.png",
+        width: 512,
+        height: 512,
+        alt: "AAREN | I am where design is",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AAREN | I am where design is",
     description:
-      "A creative studio and material house dedicated to designing and producing immersive spatial experiences — meant to evoke feeling.",
+      "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling.",
   },
   icons: {
     icon: [
