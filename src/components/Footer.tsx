@@ -196,7 +196,7 @@ export default function Footer() {
         {/* Right - Studio Tagline & Created By Attribution */}
         <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "0.25rem" }}>
           <span style={{ fontSize: "1.1rem", color: "#8A8279", letterSpacing: "0.02em", fontWeight: 600 }}>
-            Creative Studio &amp; Material House
+            I am where design is
           </span>
           <span style={{ fontSize: "0.85rem", color: "#81663F", letterSpacing: "0.04em", fontWeight: 600, opacity: 0.9 }}>
             Created by Midas Touch Enterprises

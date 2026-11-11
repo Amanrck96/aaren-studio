@@ -691,7 +691,7 @@ export default function AdminDashboardPage() {
                 color: headingColor,
                 margin: "2px 0 4px",
               }}>
-                {applyTextCase("AAREN Creative Studio & Material House", textCase, "title")}
+                {applyTextCase("AAREN | I am where design is", textCase, "title")}
               </h3>
               <p style={{
                 color: textColor,

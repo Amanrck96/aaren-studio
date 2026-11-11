@@ -148,7 +148,7 @@ export default function InstagramPage() {
             </div>
 
             <div className="insta-bio">
-              <h2>AAREN | Creative Studio & Material House</h2>
+              <h2>AAREN | I am where design is</h2>
               <p>📍 Mumbai | New Delhi | Milan</p>
               <p>Designing & producing immersive spatial experiences — meant to evoke feeling.</p>
               <p className="bio-link">aarenstudio.com</p>
