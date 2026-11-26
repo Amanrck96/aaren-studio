@@ -36,6 +36,17 @@ export const metadata: Metadata = {
     title: "AAREN | I am where design is",
     description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },

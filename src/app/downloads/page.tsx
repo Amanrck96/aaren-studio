@@ -10,17 +10,21 @@ export const metadata: Metadata = {
   title: "AAREN | I am where design is",
   description:
     "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+  metadataBase: new URL("https://www.aarenintpro.com"),
   openGraph: {
     title: "AAREN | I am where design is",
     description:
       "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
     url: "https://www.aarenintpro.com/downloads",
     siteName: "AAREN",
+    type: "website",
     images: [
       {
-        url: "/icon.png",
+        url: "https://www.aarenintpro.com/icon.png",
+        secureUrl: "https://www.aarenintpro.com/icon.png",
         width: 512,
         height: 512,
+        type: "image/png",
         alt: "AAREN | I am where design is",
       },
     ],
@@ -30,10 +34,11 @@ export const metadata: Metadata = {
     title: "AAREN | I am where design is",
     description:
       "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+    images: ["https://www.aarenintpro.com/icon.png"],
   },
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 

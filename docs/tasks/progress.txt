@@ -114,3 +114,18 @@ Initialized: 2026-08-30
   * src/app/category-downloads/page.tsx
   * docs/tasks/progress.txt
 --------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+[2026-11-26] OpenGraph Crawler & Robots Tag Fix for WhatsApp Previews
+- Status: Completed
+- Tasks Completed:
+  * Removed robots: { index: false, follow: false } across download pages which was blocking WhatsApp and social crawlers from generating rich cards.
+  * Set robots: { index: true, follow: true, googleBot: { max-image-preview: "large", max-snippet: -1 } }.
+  * Added fully qualified secureUrl, type: "image/png", and absolute URLs for og:image and twitter:image.
+- Files Modified:
+  * src/app/downloads/page.tsx
+  * src/app/aarenintpro/page.tsx
+  * src/app/category-downloads/page.tsx
+  * src/app/layout.tsx
+  * docs/tasks/progress.txt
+--------------------------------------------------------------------------------
