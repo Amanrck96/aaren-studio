@@ -6,12 +6,33 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "Aaren Intpro | Category Catalogues & Digital Specifications Hub",
+  title: "AAREN | I am where design is",
   description:
-    "Official architectural catalogues, technical specifications, and digital brochures across European luxury categories curated by Aaren Intpro.",
+    "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+  openGraph: {
+    title: "AAREN | I am where design is",
+    description:
+      "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+    url: "https://www.aarenintpro.com/category-downloads",
+    siteName: "AAREN",
+    images: [
+      {
+        url: "/icon.png",
+        width: 512,
+        height: 512,
+        alt: "AAREN | I am where design is",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AAREN | I am where design is",
+    description:
+      "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+  },
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
   },
 };
 

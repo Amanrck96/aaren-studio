@@ -6,9 +6,30 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "Aaren Intpro | Official Catalogues & Showroom Hub",
+  title: "AAREN | I am where design is",
   description:
-    "i am Where Design Is. Official architectural catalogues, technical specifications, and digital brochures across 20 European luxury brands.",
+    "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+  openGraph: {
+    title: "AAREN | I am where design is",
+    description:
+      "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+    url: "https://www.aarenintpro.com/aarenintpro",
+    siteName: "AAREN",
+    images: [
+      {
+        url: "/icon.png",
+        width: 512,
+        height: 512,
+        alt: "AAREN | I am where design is",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AAREN | I am where design is",
+    description:
+      "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+  },
   robots: {
     index: false,
     follow: false,

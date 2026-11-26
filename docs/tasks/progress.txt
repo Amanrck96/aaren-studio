@@ -99,3 +99,18 @@ Initialized: 2026-08-30
   * .env.production
   * docs/tasks/progress.txt
 --------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+[2026-11-26] Social Preview & SEO Description Update
+- Status: Completed
+- Tasks Completed:
+  * Updated primary meta description, og:description, and twitter:description in src/app/layout.tsx to:
+    "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof."
+  * Updated openGraph, twitter, and description metadata in src/app/downloads/page.tsx, src/app/aarenintpro/page.tsx, and src/app/category-downloads/page.tsx to ensure all shared links and QR hubs display the new branding.
+- Files Modified:
+  * src/app/layout.tsx
+  * src/app/downloads/page.tsx
+  * src/app/aarenintpro/page.tsx
+  * src/app/category-downloads/page.tsx
+  * docs/tasks/progress.txt
+--------------------------------------------------------------------------------

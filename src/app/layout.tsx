@@ -14,13 +14,11 @@ const jost = localFont({
 
 export const metadata: Metadata = {
   title: "AAREN | I am where design is",
-  description:
-    "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling. Our work spans disciplines, unified by the singular drive of crafting unforgettable environments.",
+  description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com"),
   openGraph: {
     title: "AAREN | I am where design is",
-    description:
-      "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling.",
+    description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
     url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com",
     siteName: "AAREN",
     type: "website",
@@ -36,8 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AAREN | I am where design is",
-    description:
-      "I am where design is — dedicated to designing and producing immersive spatial experiences meant to evoke feeling.",
+    description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
   },
   icons: {
     icon: [
