@@ -24,9 +24,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/icon.png",
+        url: "https://www.aarenintpro.com/icon.png",
+        secureUrl: "https://www.aarenintpro.com/icon.png",
         width: 512,
         height: 512,
+        type: "image/png",
         alt: "AAREN | I am where design is",
       },
     ],
@@ -35,6 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AAREN | I am where design is",
     description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
+    images: ["https://www.aarenintpro.com/icon.png"],
   },
   robots: {
     index: true,
