@@ -62,7 +62,7 @@ function resolveGoogleDriveDownloadUrl(url: string): string {
   return url;
 }
 
-async function handlePdfProxy(rawUrl: string | null) {
+async function handlePdfProxy(rawUrl: string | null, requestOrigin?: string) {
   if (!rawUrl || !rawUrl.trim()) {
     return NextResponse.json(
       { success: false, error: "Missing 'url' parameter" },
@@ -102,6 +102,16 @@ async function handlePdfProxy(rawUrl: string | null) {
         },
       });
     }
+
+    // On serverless deploys (Netlify/Cloudflare), public/ is served by CDN rather than Lambda disk
+    if (cleanPath.startsWith("api/")) {
+      return NextResponse.json(
+        { success: false, error: "Invalid recursive proxy path" },
+        { status: 400, headers: CORS_HEADERS }
+      );
+    }
+    const baseOrigin = requestOrigin || process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com";
+    targetUrl = new URL(`/${cleanPath}`, baseOrigin).toString();
   }
 
   // 2. Normalize Firebase Storage URL (Ensure %2F in /o/ paths and alt=media is preserved)
@@ -190,9 +200,9 @@ async function handlePdfProxy(rawUrl: string | null) {
 
 export async function GET(request: Request) {
   try {
-    const { searchParams } = new URL(request.url);
-    const targetUrl = searchParams.get("url");
-    return await handlePdfProxy(targetUrl);
+    const reqUrl = new URL(request.url);
+    const targetUrl = reqUrl.searchParams.get("url");
+    return await handlePdfProxy(targetUrl, reqUrl.origin);
   } catch (err: any) {
     console.error("PDF Proxy GET Error:", err);
     return NextResponse.json(
@@ -204,9 +214,10 @@ export async function GET(request: Request) {
 
 export async function POST(request: Request) {
   try {
+    const reqUrl = new URL(request.url);
     const body = await request.json().catch(() => ({}));
     const targetUrl = body?.url;
-    return await handlePdfProxy(targetUrl);
+    return await handlePdfProxy(targetUrl, reqUrl.origin);
   } catch (err: any) {
     console.error("PDF Proxy POST Error:", err);
     return NextResponse.json(

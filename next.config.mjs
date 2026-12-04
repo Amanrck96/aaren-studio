@@ -5,6 +5,30 @@ const nextConfig = {
   turbopack: {
     root: path.resolve("."),
   },
+  outputFileTracingExcludes: {
+    "/**": [
+      "./public/**/*",
+      "public/**/*",
+      "./data/backups/**/*",
+      "data/backups/**/*",
+      "./data/recovered_firebase_store.json",
+      "data/recovered_firebase_store.json",
+      "./node_modules/@prisma/engines/**/*",
+      "node_modules/@prisma/engines/**/*",
+      "./node_modules/prisma/build/**/*",
+      "node_modules/prisma/build/**/*",
+      "./node_modules/typescript/**/*",
+      "node_modules/typescript/**/*",
+      "./node_modules/@img/**/*",
+      "node_modules/@img/**/*",
+      "./node_modules/.prisma/client/*windows*",
+      "node_modules/.prisma/client/*windows*",
+      "./node_modules/.prisma/client/*musl*",
+      "node_modules/.prisma/client/*musl*",
+      "./node_modules/.prisma/client/*.tmp*",
+      "node_modules/.prisma/client/*.tmp*",
+    ],
+  },
   images: {
     unoptimized: true,
     minimumCacheTTL: 31536000, // 1 year Vercel CDN cache for images

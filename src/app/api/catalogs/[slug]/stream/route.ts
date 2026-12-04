@@ -151,6 +151,32 @@ export async function GET(req: Request, { params }: RouteProps) {
           },
         });
       }
+
+      // Serverless fallback: fetch static asset from CDN origin when public/ is not bundled in Lambda
+      const cdnPath = cleanRelative.startsWith("catalogs") || cleanRelative.startsWith("catalogues")
+        ? cleanRelative
+        : `catalogs/${path.basename(cleanRelative)}`;
+      const origin = url.origin || process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com";
+      const cdnCandidates = [
+        new URL(`/${cleanRelative}`, origin).toString(),
+        new URL(`/${cdnPath}`, origin).toString(),
+      ];
+      for (const cdnUrl of cdnCandidates) {
+        try {
+          const cdnRes = await fetch(cdnUrl);
+          if (cdnRes.ok && cdnRes.body) {
+            return new Response(cdnRes.body, {
+              headers: {
+                "Content-Type": "application/pdf",
+                "Content-Disposition": `inline; filename="${slug}.pdf"`,
+                "Cache-Control": "private, no-cache, no-store, must-revalidate",
+              },
+            });
+          }
+        } catch {
+          // try next candidate
+        }
+      }
     }
 
     return new Response("PDF source file not found or unavailable for streaming", { status: 404 });
