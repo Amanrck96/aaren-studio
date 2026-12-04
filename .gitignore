@@ -34,10 +34,11 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
-# vercel & firebase & genkit
+# vercel & firebase & genkit & netlify
 .vercel
 .firebase
 .genkit
+.netlify
 firebase-debug.log*
 
 # typescript
