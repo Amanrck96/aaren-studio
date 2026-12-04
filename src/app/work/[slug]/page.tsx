@@ -298,9 +298,8 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         {prevProject ? (
           <Link
             href={`/work/${prevProject.slug}`}
+            className="hover:bg-[#111] transition-colors"
             style={{ padding: "40px 28px", borderRight: "1px solid #1a1a1a", display: "flex", alignItems: "center", gap: "16px", textDecoration: "none" }}
-            onMouseOver={(e) => (e.currentTarget.style.background = "#111")}
-            onMouseOut={(e) => (e.currentTarget.style.background = "transparent")}
           >
             <ArrowLeft size={18} style={{ color: "rgba(255,255,255,0.4)", flexShrink: 0 }} />
             <div>
@@ -313,9 +312,8 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         {nextProject ? (
           <Link
             href={`/work/${nextProject.slug}`}
+            className="hover:bg-[#111] transition-colors"
             style={{ padding: "40px 28px", display: "flex", alignItems: "center", justifyContent: "flex-end", gap: "16px", textDecoration: "none" }}
-            onMouseOver={(e) => (e.currentTarget.style.background = "#111")}
-            onMouseOut={(e) => (e.currentTarget.style.background = "transparent")}
           >
             <div style={{ textAlign: "right" }}>
               <p style={{ fontSize: "11px", letterSpacing: "0.08em", textTransform: "uppercase", color: "rgba(255,255,255,0.3)", marginBottom: "6px" }}>Next</p>
