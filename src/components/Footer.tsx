@@ -4,18 +4,19 @@ import { useState, useEffect } from "react";
 import { SiteSettingsItem, DEFAULT_SETTINGS } from "@/lib/types";
 import { usePathname } from "next/navigation";
 
-export default function Footer() {
+export default function Footer({ initialSettings }: { initialSettings?: SiteSettingsItem | null }) {
   const pathname = usePathname();
-  const [settings, setSettings] = useState<SiteSettingsItem>(DEFAULT_SETTINGS);
+  const [settings, setSettings] = useState<SiteSettingsItem>(initialSettings || DEFAULT_SETTINGS);
 
   useEffect(() => {
+    if (initialSettings) return;
     fetch("/api/site-settings")
       .then((res) => res.json())
       .then((json) => {
         if (json.success && json.data) setSettings(json.data);
       })
       .catch(() => {});
-  }, []);
+  }, [initialSettings]);
 
   if (
     pathname?.startsWith("/admin") ||

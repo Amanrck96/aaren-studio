@@ -129,3 +129,29 @@ Initialized: 2026-08-30
   * src/app/layout.tsx
   * docs/tasks/progress.txt
 --------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+[2026-12-04] Cloudflare Workers Compatibility & Free-Tier Deployment Fixes
+- Status: Completed
+- Tasks Completed:
+  * Untracked oversized public/catalogues/Mirage/catalogue-glocal-pdf.pdf (26.19 MiB > Cloudflare's 25 MiB static asset limit) from Git via .gitignore + git rm --cached (local file preserved).
+  * Updated Mirage Glocal PDF references in src/lib/brands.ts, src/utils/pdfThumbnail.ts, and data/catalogs.json to use the verified live Firebase Storage URL.
+  * Removed unsupported `export const runtime = "edge"` from src/app/go/route.ts for @opennextjs/cloudflare compatibility.
+  * Enabled `images: { unoptimized: true }` in next.config.mjs so images render without requiring paid Cloudflare Images bindings.
+  * Eliminated redundant /api/site-settings client fetches in src/components/Footer.tsx by passing server settings from src/app/layout.tsx, and removed the 25-second 15-endpoint auto-polling loop in src/app/admin/dashboard/page.tsx.
+- Files Modified:
+  * .gitignore
+  * data/catalogs.json
+  * next.config.mjs
+  * src/app/admin/dashboard/page.tsx
+  * src/app/go/route.ts
+  * src/app/layout.tsx
+  * src/components/Footer.tsx
+  * src/lib/brands.ts
+  * src/utils/pdfThumbnail.ts
+  * docs/tasks/progress.txt
+- Verification:
+  * Verified zero git-tracked files in public/ exceed 25 MiB.
+  * Verified npx tsc --noEmit passed (exit code 0).
+  * Verified npm run build passed (exit code 0).
+--------------------------------------------------------------------------------

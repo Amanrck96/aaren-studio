@@ -6,6 +6,7 @@ const nextConfig = {
     root: path.resolve("."),
   },
   images: {
+    unoptimized: true,
     minimumCacheTTL: 31536000, // 1 year Vercel CDN cache for images
     formats: ["image/avif", "image/webp"], // Compresses image bandwidth by 70%
     remotePatterns: [

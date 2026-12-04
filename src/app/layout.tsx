@@ -129,7 +129,7 @@ export default async function RootLayout({
           <CustomCursor />
           <Header />
           <main>{children}</main>
-          <Footer />
+          <Footer initialSettings={settings} />
         </SmoothScroll>
       </body>
     </html>

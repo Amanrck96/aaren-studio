@@ -374,7 +374,7 @@ const BRANDS: Brand[] = [
       { id: "fm-06", name: "Towel Rail", collection: "Accessories", finish: "Brushed Gold" },
     ],
     catalogues: [
-      { title: "Fima Carlo Frattini Tapware & Shower Systems", subtitle: "Sculpted Italian Water Architecture", file: "Mirage/catalogue-glocal-pdf.pdf" },
+      { title: "Fima Carlo Frattini Tapware & Shower Systems", subtitle: "Sculpted Italian Water Architecture", file: "https://firebasestorage.googleapis.com/v0/b/aarenintpro-1c09f.firebasestorage.app/o/Catalogues%2F1787722402344_catalogue-glocal-pdf.pdf?alt=media&token=15e60683-4239-415c-b5d4-d8265084f04b" },
     ],
   },
   {
@@ -461,7 +461,7 @@ const BRANDS: Brand[] = [
       { title: "Clay Collection", file: "Mirage/catalogue-clay-pdf.pdf" },
       { title: "Elysian Collection", file: "Mirage/catalogue-elysian-travertini-pdf.pdf" },
       { title: "Elysian Travertini", file: "Mirage/catalogue-elysian-travertini-pdf.pdf" },
-      { title: "Glocal Collection", file: "Mirage/catalogue-glocal-pdf.pdf" },
+      { title: "Glocal Collection", file: "https://firebasestorage.googleapis.com/v0/b/aarenintpro-1c09f.firebasestorage.app/o/Catalogues%2F1787722402344_catalogue-glocal-pdf.pdf?alt=media&token=15e60683-4239-415c-b5d4-d8265084f04b" },
       { title: "Indomita Collection", file: "Mirage/catalogue-indomita-pdf.pdf" },
       { title: "Izumi Collection", file: "Mirage/catalogue-izumi-pdf.pdf" },
       { title: "Jewels 2.0", subtitle: "Precious Stone Series", file: "Mirage/catalogue-jewels-2-0-pdf.pdf" },

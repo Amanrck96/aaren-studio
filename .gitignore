@@ -44,10 +44,11 @@ firebase-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Ignore large PDFs >40MB that exceed GitHub limits
+# Ignore large PDFs >25MB that exceed GitHub/Cloudflare asset limits
 public/catalogues/Mirage/catalogue-jewels-2-0-pdf.pdf
 public/catalogues/Mirage/catalogue-jurupa-pdf.pdf
 public/catalogues/Mirage/catalogue-elysian-pdf.pdf
+public/catalogues/Mirage/catalogue-glocal-pdf.pdf
 public/catalogues/Inkiastro Bianco/CATALOGO_MATERIAPRIMA_2026_2a.pdf
 
 # Local store backups

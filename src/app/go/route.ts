@@ -10,8 +10,6 @@
  */
 import { NextRequest, NextResponse } from "next/server";
 
-export const runtime = "edge";
-
 export function GET(req: NextRequest) {
   const { origin, searchParams } = req.nextUrl;
   const rawUrl = req.url;

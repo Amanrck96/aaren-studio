@@ -143,24 +143,6 @@ export default function AdminDashboardPage() {
 
   useEffect(() => {
     fetchDashboardStats();
-
-    // Auto-refresh when tab gains focus or becomes visible
-    const handleFocus = () => fetchDashboardStats();
-    const handleVisibilityChange = () => {
-      if (document.visibilityState === "visible") fetchDashboardStats();
-    };
-
-    window.addEventListener("focus", handleFocus);
-    document.addEventListener("visibilitychange", handleVisibilityChange);
-
-    // Periodic live sync every 25 seconds
-    const interval = setInterval(fetchDashboardStats, 25000);
-
-    return () => {
-      window.removeEventListener("focus", handleFocus);
-      document.removeEventListener("visibilitychange", handleVisibilityChange);
-      clearInterval(interval);
-    };
   }, []);
 
   const handleCreateBackup = async () => {

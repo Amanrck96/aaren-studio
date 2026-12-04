@@ -311,7 +311,7 @@ export function resolveCatalogDetails(item: {
     } else if (brandLower.includes("mirage")) {
       if (nameLower.includes("travertini") || urlLower.includes("travertini")) resolvedPdf = "/catalogues/Mirage/catalogue-elysian-travertini-pdf.pdf";
       else if (nameLower.includes("elysian") || urlLower.includes("elysian")) resolvedPdf = "/catalogues/Mirage/catalogue-elysian-pdf.pdf";
-      else if (nameLower.includes("glocal") || urlLower.includes("glocal")) resolvedPdf = "/catalogues/Mirage/catalogue-glocal-pdf.pdf";
+      else if (nameLower.includes("glocal") || urlLower.includes("glocal")) resolvedPdf = "https://firebasestorage.googleapis.com/v0/b/aarenintpro-1c09f.firebasestorage.app/o/Catalogues%2F1787722402344_catalogue-glocal-pdf.pdf?alt=media&token=15e60683-4239-415c-b5d4-d8265084f04b";
       else if (nameLower.includes("indomita") || urlLower.includes("indomita")) resolvedPdf = "/catalogues/Mirage/catalogue-indomita-pdf.pdf";
       else if (nameLower.includes("izumi") || urlLower.includes("izumi")) resolvedPdf = "/catalogues/Mirage/catalogue-izumi-pdf.pdf";
       else if (nameLower.includes("jewels") || urlLower.includes("jewels")) resolvedPdf = "/catalogues/Mirage/catalogue-jewels-2-0-pdf.pdf";
