@@ -69,7 +69,7 @@ export default function QRCodeChimpShowroom({
   brandFolders,
   currentBrand,
   categories = [],
-  initialTab = "brands",
+  initialTab = "categories",
 }: QRCodeChimpShowroomProps) {
   const [copied, setCopied] = useState(false);
   const [activeTab, setActiveTab] = useState<"brands" | "categories">(initialTab);
@@ -539,7 +539,7 @@ export default function QRCodeChimpShowroom({
               gap: "10px",
             }}
           >
-            {/* ── Tabs Bar: Brands vs Categories ── */}
+            {/* ── Tabs Bar: Categories vs Brands ── */}
             <div
               role="tablist"
               aria-label="Showroom Navigation Tabs"
@@ -556,54 +556,6 @@ export default function QRCodeChimpShowroom({
                 width: "100%",
               }}
             >
-              <button
-                type="button"
-                role="tab"
-                aria-selected={activeTab === "brands"}
-                onClick={() => {
-                  setActiveTab("brands");
-                  setSearchQuery("");
-                }}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "8px",
-                  padding: "11px 16px",
-                  borderRadius: "12px",
-                  border: "none",
-                  cursor: "pointer",
-                  transition: "all 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
-                  backgroundColor: activeTab === "brands" ? "#81663F" : "transparent",
-                  color: activeTab === "brands" ? "#FFFFFF" : "#6A6359",
-                  boxShadow:
-                    activeTab === "brands"
-                      ? "0 4px 14px rgba(129, 102, 63, 0.35)"
-                      : "none",
-                  fontWeight: activeTab === "brands" ? 700 : 500,
-                  fontSize: "14px",
-                  letterSpacing: "0.02em",
-                }}
-              >
-                <Building2 style={{ width: 16, height: 16 }} />
-                <span>Brands</span>
-                <span
-                  style={{
-                    fontSize: "11px",
-                    padding: "2px 7px",
-                    borderRadius: "9999px",
-                    backgroundColor:
-                      activeTab === "brands"
-                        ? "rgba(255, 255, 255, 0.22)"
-                        : "rgba(129, 102, 63, 0.1)",
-                    color: activeTab === "brands" ? "#FFFFFF" : "#81663F",
-                    fontWeight: 700,
-                  }}
-                >
-                  {searchQuery.trim() ? filteredBrands.length : brandsList.length}
-                </span>
-              </button>
-
               <button
                 type="button"
                 role="tab"
@@ -649,6 +601,54 @@ export default function QRCodeChimpShowroom({
                   }}
                 >
                   {searchQuery.trim() ? filteredCategories.length : categoriesList.length}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === "brands"}
+                onClick={() => {
+                  setActiveTab("brands");
+                  setSearchQuery("");
+                }}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "8px",
+                  padding: "11px 16px",
+                  borderRadius: "12px",
+                  border: "none",
+                  cursor: "pointer",
+                  transition: "all 0.25s cubic-bezier(0.16, 1, 0.3, 1)",
+                  backgroundColor: activeTab === "brands" ? "#81663F" : "transparent",
+                  color: activeTab === "brands" ? "#FFFFFF" : "#6A6359",
+                  boxShadow:
+                    activeTab === "brands"
+                      ? "0 4px 14px rgba(129, 102, 63, 0.35)"
+                      : "none",
+                  fontWeight: activeTab === "brands" ? 700 : 500,
+                  fontSize: "14px",
+                  letterSpacing: "0.02em",
+                }}
+              >
+                <Building2 style={{ width: 16, height: 16 }} />
+                <span>Brands</span>
+                <span
+                  style={{
+                    fontSize: "11px",
+                    padding: "2px 7px",
+                    borderRadius: "9999px",
+                    backgroundColor:
+                      activeTab === "brands"
+                        ? "rgba(255, 255, 255, 0.22)"
+                        : "rgba(129, 102, 63, 0.1)",
+                    color: activeTab === "brands" ? "#FFFFFF" : "#81663F",
+                    fontWeight: 700,
+                  }}
+                >
+                  {searchQuery.trim() ? filteredBrands.length : brandsList.length}
                 </span>
               </button>
             </div>

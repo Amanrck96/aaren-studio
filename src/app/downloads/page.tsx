@@ -62,7 +62,7 @@ export default async function DownloadsPage({ searchParams }: PageProps) {
       mode="hub"
       brandFolders={brandFolders}
       categories={categoryFolders}
-      initialTab={resolvedSearchParams?.tab === "categories" ? "categories" : "brands"}
+      initialTab={resolvedSearchParams?.tab === "brands" ? "brands" : "categories"}
     />
   );
 }
