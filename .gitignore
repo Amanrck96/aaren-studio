@@ -34,16 +34,21 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
-# vercel & firebase & genkit & netlify
+# vercel & firebase & genkit & netlify & cloudflare
 .vercel
 .firebase
 .genkit
 .netlify
+.open-next
+.wrangler
+.dev.vars*
+!.dev.vars.example
 firebase-debug.log*
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+cloudflare-env.d.ts
 
 # Ignore large PDFs >25MB that exceed GitHub/Cloudflare asset limits
 public/catalogues/Mirage/catalogue-jewels-2-0-pdf.pdf

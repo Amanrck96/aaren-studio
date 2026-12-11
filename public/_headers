@@ -1,0 +1,22 @@
+# https://developers.cloudflare.com/workers/static-assets/headers
+# https://opennext.js.org/cloudflare/caching#static-assets-caching
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/catalogs/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/catalogues/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/brands/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/categories/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/brand_logos/*
+  Cache-Control: public,max-age=31536000,immutable
+
+/brand_logos_pdf/*
+  Cache-Control: public,max-age=31536000,immutable

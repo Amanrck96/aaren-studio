@@ -184,17 +184,20 @@ async function handlePdfProxy(rawUrl: string | null, requestOrigin?: string) {
     );
   }
 
-  const arrayBuffer = await response.arrayBuffer();
   const contentType = response.headers.get("content-type") || "application/pdf";
+  const contentLength = response.headers.get("content-length");
+  const headers: Record<string, string> = {
+    "Content-Type": contentType.includes("pdf") ? "application/pdf" : contentType,
+    "Cache-Control": "public, max-age=86400, s-maxage=86400",
+    ...CORS_HEADERS,
+  };
+  if (contentLength) {
+    headers["Content-Length"] = contentLength;
+  }
 
-  return new NextResponse(arrayBuffer, {
+  return new NextResponse(response.body, {
     status: 200,
-    headers: {
-      "Content-Type": contentType.includes("pdf") ? "application/pdf" : contentType,
-      "Content-Length": arrayBuffer.byteLength.toString(),
-      "Cache-Control": "public, max-age=86400, s-maxage=86400",
-      ...CORS_HEADERS,
-    },
+    headers,
   });
 }
 
