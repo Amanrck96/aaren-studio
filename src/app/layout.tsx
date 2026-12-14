@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import localFont from "next/font/local";
+import { buildSiteMetadata, SITE_URL } from "@/lib/site-metadata";
 
 const jost = localFont({
   src: "./fonts/Jost-VariableFont_wght.ttf",
@@ -12,33 +13,7 @@ const jost = localFont({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "AAREN | I am where design is",
-  description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com"),
-  openGraph: {
-    title: "AAREN | I am where design is",
-    description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.aarenintpro.com",
-    siteName: "AAREN",
-    type: "website",
-    images: [
-      {
-        url: "https://www.aarenintpro.com/icon.png",
-        secureUrl: "https://www.aarenintpro.com/icon.png",
-        width: 512,
-        height: 512,
-        type: "image/png",
-        alt: "AAREN | I am where design is",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "AAREN | I am where design is",
-    description: "Bengaluru's premier material house and luxury lifestyle curator, dedicated to providing world-class interior products under one roof.",
-    images: ["https://www.aarenintpro.com/icon.png"],
-  },
+export const metadata: Metadata = buildSiteMetadata(SITE_URL, {
   robots: {
     index: true,
     follow: true,
@@ -61,7 +36,7 @@ export const metadata: Metadata = {
     ],
     shortcut: "/favicon.ico",
   },
-};
+});
 
 import { getSiteSettingsStore } from "@/lib/store";
 
